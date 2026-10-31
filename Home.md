@@ -14,6 +14,8 @@ Welcome to the official Soundboard Maker documentation. Choose your language for
 | [Questions fréquentes](https://github.com/Fablitox/SoundBoardMaker/wiki/FAQ-FR) | [Frequently asked questions](https://github.com/Fablitox/SoundBoardMaker/wiki/FAQ-EN) |
 | [Assistance](https://github.com/Fablitox/SoundBoardMaker/wiki/Assistance-FR) | [Support](https://github.com/Fablitox/SoundBoardMaker/wiki/Support-EN) |
 
-**Version 1.0 en préparation / Version 1.0 coming soon.** Les téléchargements officiels seront disponibles après publication / Official downloads will be available after publication.
+**Soundboard Maker 1.0.0 — Disponible ! / Available now!**
+
+[Télécharger pour Windows / Download for Windows](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/SoundboardMaker-Setup-1.0.0.exe) · [Plugin Stream Deck](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/com.soundboardmaker.streamdeck.streamDeckPlugin) · [Notes de version / Release notes](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0)
 
 [Site officiel / Official website](https://sbmaker.fablitox.fr/) · [Releases](https://github.com/Fablitox/SoundBoardMaker/releases) · [Discussions](https://github.com/Fablitox/SoundBoardMaker/discussions)

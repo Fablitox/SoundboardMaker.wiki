@@ -2,7 +2,9 @@
 
 # Installation de Soundboard Maker
 
-> **Version 1.0 en préparation.** Les liens de téléchargement seront ajoutés lors de la première release publique.
+> **Soundboard Maker 1.0.0 est disponible.** Consultez les [notes de version officielles](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0).
+
+[Télécharger pour Windows](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/SoundboardMaker-Setup-1.0.0.exe) · [Plugin Stream Deck](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/com.soundboardmaker.streamdeck.streamDeckPlugin) · [Notes de version 1.0.0](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0) · [Installation](https://github.com/Fablitox/SoundBoardMaker/wiki/Installation-FR)
 
 ## Configuration
 
@@ -14,7 +16,7 @@
 ## Installer le logiciel
 
 1. Ouvrez la page [Releases](https://github.com/Fablitox/SoundBoardMaker/releases).
-2. Sélectionnez la version stable publiée et téléchargez **l'installateur Windows (.exe)**.
+2. Sélectionnez la version stable publiée et téléchargez [**SoundboardMaker-Setup-1.0.0.exe**](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/SoundboardMaker-Setup-1.0.0.exe) pour la version 1.0.0.
 3. Vérifiez le nom du fichier, sa version et, lorsqu'elle est fournie, son empreinte SHA-256.
 4. Lancez l'installateur et suivez les instructions.
 5. Ouvrez Soundboard Maker et configurez votre bibliothèque audio.
@@ -26,7 +28,7 @@ Aucune distribution ZIP/portable n'est prévue.
 Tant que l'intégration n'est pas publiée sur Elgato Marketplace :
 
 1. Installez le logiciel officiel **Elgato Stream Deck**.
-2. Depuis la même release Soundboard Maker, téléchargez le fichier **.streamDeckPlugin**.
+2. Depuis la même release Soundboard Maker, téléchargez [**com.soundboardmaker.streamdeck.streamDeckPlugin**](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/com.soundboardmaker.streamdeck.streamDeckPlugin) pour la version 1.0.0.
 3. Ouvrez ce fichier avec Stream Deck et confirmez l'installation du plugin.
 4. Vérifiez que Soundboard Maker est lancé et que les actions du plugin sont disponibles.
 

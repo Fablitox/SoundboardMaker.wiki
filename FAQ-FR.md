@@ -4,15 +4,17 @@
 
 ### Soundboard Maker est-il gratuit ou open source ?
 
-Le dépôt public distribue l'application et sa documentation, mais **n'expose pas le code source**. Les conditions exactes de distribution de la version 1.0 seront indiquées lors de sa publication ; ce dépôt n'accorde pas de licence open source.
+Le dépôt public distribue l'application et sa documentation, mais **n'expose pas le code source**. Consultez les informations de distribution accompagnant la [release 1.0.0](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0) ; ce dépôt n'accorde pas de licence open source.
 
-### Quand la version 1.0 sera-t-elle disponible ?
+### La version 1.0.0 est-elle disponible ?
 
-La version 1.0 est en préparation. Une date n'est pas annoncée pour l'instant. Les téléchargements officiels apparaîtront sur [Releases](https://github.com/Fablitox/SoundBoardMaker/releases) lorsqu'elle sera publiée.
+Oui. **Soundboard Maker 1.0.0 est disponible** dans la [release officielle](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0).
+
+[Télécharger pour Windows](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/SoundboardMaker-Setup-1.0.0.exe) · [Plugin Stream Deck](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/com.soundboardmaker.streamdeck.streamDeckPlugin) · [Notes de version 1.0.0](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0) · [Installation](https://github.com/Fablitox/SoundBoardMaker/wiki/Installation-FR)
 
 ### Pourquoi ne trouve-t-on pas de fichier ZIP portable ?
 
-Soundboard Maker sera distribué avec **un installateur Windows .exe**. Aucune version portable/ZIP n'est prévue.
+Soundboard Maker est distribué avec **un installateur Windows .exe**. Aucune version portable/ZIP n'est prévue.
 
 ### Comment installer le plugin Stream Deck ?
 

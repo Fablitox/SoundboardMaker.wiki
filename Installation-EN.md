@@ -2,7 +2,9 @@
 
 # Installing Soundboard Maker
 
-> **Version 1.0 is being prepared.** Downloads will be available after the first stable public release.
+> **Soundboard Maker 1.0.0 is now available.** Read the [official release notes](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0).
+
+[Download for Windows](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/SoundboardMaker-Setup-1.0.0.exe) · [Stream Deck plugin](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/com.soundboardmaker.streamdeck.streamDeckPlugin) · [1.0.0 release notes](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0) · [Installation](https://github.com/Fablitox/SoundBoardMaker/wiki/Installation-EN)
 
 ## Requirements
 
@@ -14,7 +16,7 @@
 ## Install the Windows app
 
 1. Open [Releases](https://github.com/Fablitox/SoundBoardMaker/releases).
-2. Select the stable release and download its **Windows installer (.exe)**.
+2. Select the stable release and download [**SoundboardMaker-Setup-1.0.0.exe**](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/SoundboardMaker-Setup-1.0.0.exe) for version 1.0.0.
 3. Verify the filename, version and SHA-256 checksum when provided.
 4. Run the installer and follow the instructions.
 5. Launch Soundboard Maker and configure your sound library.
@@ -26,7 +28,7 @@ No portable ZIP edition is planned.
 Until the plugin is available on the Elgato Marketplace:
 
 1. Install the official **Elgato Stream Deck** software.
-2. Download the **.streamDeckPlugin** file from the matching Soundboard Maker release.
+2. Download [**com.soundboardmaker.streamdeck.streamDeckPlugin**](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/com.soundboardmaker.streamdeck.streamDeckPlugin) for version 1.0.0 from the matching Soundboard Maker release.
 3. Open the file with Stream Deck and approve installation.
 4. Check that Soundboard Maker is running and its actions are available in Stream Deck.
 
