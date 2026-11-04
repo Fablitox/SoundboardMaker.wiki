@@ -13,4 +13,4 @@ Soundboard Maker brings together a sound library, an audio editor, system record
 
 [Download for Windows](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/SoundboardMaker-Setup-1.0.0.exe) · [Stream Deck plugin](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/com.soundboardmaker.streamdeck.streamDeckPlugin) · [1.0.0 release notes](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0) · [Installation](https://github.com/Fablitox/SoundBoardMaker/wiki/Installation-EN)
 
-Explore the app on the [official website](https://sbmaker.fablitox.fr/).
+Explore the app on the [official website](https://soundboardmaker.com/en/).

@@ -20,4 +20,4 @@
 
 ---
 
-[Site / Website](https://sbmaker.fablitox.fr/) · [Releases](https://github.com/Fablitox/SoundBoardMaker/releases) · [Discussions](https://github.com/Fablitox/SoundBoardMaker/discussions)
+[Site / Website](https://soundboardmaker.com/) · [Releases](https://github.com/Fablitox/SoundBoardMaker/releases) · [Discussions](https://github.com/Fablitox/SoundBoardMaker/discussions)
