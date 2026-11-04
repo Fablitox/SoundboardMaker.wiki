@@ -1,53 +1,67 @@
 [Français](https://github.com/Fablitox/SoundBoardMaker/wiki/Installation-FR) · [English](https://github.com/Fablitox/SoundBoardMaker/wiki/Installation-EN) · [Accueil / Home](https://github.com/Fablitox/SoundBoardMaker/wiki)
 
-# Installing Soundboard Maker
+# Install Soundboard Maker
 
-> **Soundboard Maker 1.0.0 is now available.** Read the [official release notes](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0).
+Soundboard Maker runs on **64-bit Windows 11**. You need a working audio output for playback and relevant capture features. The app works without a Stream Deck; its integration requires the Elgato Stream Deck software and the Soundboard Maker plugin.
 
-[Download for Windows](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/SoundboardMaker-Setup-1.0.0.exe) · [Stream Deck plugin](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/com.soundboardmaker.streamdeck.streamDeckPlugin) · [1.0.0 release notes](https://github.com/Fablitox/SoundboardMaker/releases/tag/1.0.0) · [Installation](https://github.com/Fablitox/SoundBoardMaker/wiki/Installation-EN)
+## 1. Download Soundboard Maker
 
-## Requirements
+### Recommended method — official website
 
-- 64-bit Windows 11.
-- A working audio output for playback and relevant capture features.
-- For Stream Deck integration: Elgato Stream Deck software and the Soundboard Maker plugin.
-- **To send sounds into a game's or Discord's virtual microphone input: Elgato Wave Link is required for the routing supported by Soundboard Maker.** Normal speaker/headphone playback does not require it.
+Open the [official website's download section](https://soundboardmaker.com/en/#download), then click **Download the app**. This button starts the Windows installer download without having to browse the files in a GitHub release.
 
-## Install the Windows app
+### Alternative method — GitHub
 
-1. Open [Releases](https://github.com/Fablitox/SoundBoardMaker/releases).
-2. Select the stable release and download [**SoundboardMaker-Setup-1.0.0.exe**](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/SoundboardMaker-Setup-1.0.0.exe) for version 1.0.0.
-3. Verify the filename, version and SHA-256 checksum when provided.
-4. Run the installer and follow the instructions.
-5. Launch Soundboard Maker and configure your sound library.
+Open the [latest published release on GitHub](https://github.com/Fablitox/SoundBoardMaker/releases/latest). You can read the release notes and download the Windows `.exe` installer from the **Assets** section.
 
-No portable ZIP edition is planned.
+[Previous releases](https://github.com/Fablitox/SoundBoardMaker/releases) remain available if you need to consult an older version. No portable ZIP edition is planned.
 
-## Install the Stream Deck plugin
+## 2. Install the app
 
-Until the plugin is available on the Elgato Marketplace:
+1. Locate the downloaded Windows installer, named in the form `SoundboardMaker-Setup-<version>.exe`.
+2. Verify its filename, version and, when provided in the corresponding release, its **SHA-256** checksum.
+3. Run the installer and follow the on-screen instructions.
+4. Launch Soundboard Maker and configure your sound library.
+
+## 3. Install the Stream Deck plugin (optional)
+
+**The plugin is optional: Soundboard Maker and its built-in Soundboard work without a Stream Deck.** To use Stream Deck keys, you need the **Elgato Stream Deck** software.
+
+The plugin is not yet available on **Elgato Marketplace**. Installation is currently manual:
 
 1. Install the official **Elgato Stream Deck** software.
-2. Download [**com.soundboardmaker.streamdeck.streamDeckPlugin**](https://github.com/Fablitox/SoundboardMaker/releases/download/1.0.0/com.soundboardmaker.streamdeck.streamDeckPlugin) for version 1.0.0 from the matching Soundboard Maker release.
-3. Open the file with Stream Deck and approve installation.
-4. Check that Soundboard Maker is running and its actions are available in Stream Deck.
+2. In the [official website's download section](https://soundboardmaker.com/en/#download), click **Download the plugin**. You can also get `com.soundboardmaker.streamdeck.streamDeckPlugin` from the **Assets** of the [latest GitHub release](https://github.com/Fablitox/SoundBoardMaker/releases/latest). Use the plugin provided with the same release as the app.
+3. Open the `.streamDeckPlugin` file with the Stream Deck software and confirm the plugin installation.
+4. Check that Soundboard Maker is running and that its plugin actions are available in Stream Deck.
 
-The plugin has its own version number.
+The plugin has its own version number, which may differ from the app's version.
 
-## Play sounds through your microphone
+## 4. Configure your microphone
 
-To send sounds into Discord or a game, follow the [Wave Link and MicrophoneFX guide](https://github.com/Fablitox/SoundBoardMaker/wiki/Wave-Link-EN). Ordinary headphone or speaker playback does not require Wave Link.
+**Elgato Wave Link is required to send your sounds into a virtual microphone in the supported setup**, for example in Discord or a game. Soundboard Maker does not create its own virtual microphone.
 
-## Updates
+Wave Link is not required for ordinary headphone or speaker playback.
 
-Soundboard Maker checks for published releases on app launch and also offers a manual check. Installing a new version remains the user's choice.
+Follow the [Wave Link and MicrophoneFX guide](https://github.com/Fablitox/SoundBoardMaker/wiki/Wave-Link-EN) to configure audio routing.
 
-Finish recording or editing before updating. Review the release notes and verify settings, sound libraries and assignments after installation.
+## 5. Update Soundboard Maker
 
-## Need help?
+Soundboard Maker checks for published releases at launch and also offers a manual check in the app. It can notify you of a new version; **you remain in control of downloading and installing it**.
 
-See [Support](https://github.com/Fablitox/SoundBoardMaker/wiki/Support-EN) or open an [issue](https://github.com/Fablitox/SoundBoardMaker/issues). Never include private audio, logs with personal data or access tokens.
+1. Finish any editing and recording in progress.
+2. Read the [latest published release notes](https://github.com/Fablitox/SoundBoardMaker/releases/latest) for any specific instructions.
+3. Download the installer from the [official website](https://soundboardmaker.com/en/#download) or the **Assets** of that release.
+4. Verify the file, then run the installer and follow its instructions.
+5. After installation, check your settings, sound libraries and assignments. If you use Stream Deck, also read the release's instructions for the matching plugin.
 
+## 6. Support
+
+- [Frequently asked questions](https://github.com/Fablitox/SoundBoardMaker/wiki/FAQ-EN): answers to common questions.
+- [Support guide](https://github.com/Fablitox/SoundBoardMaker/wiki/Support-EN): information to prepare and how to collect diagnostic logs.
+- [GitHub Issues](https://github.com/Fablitox/SoundBoardMaker/issues): report a reproducible bug.
+- [GitHub Discussions](https://github.com/Fablitox/SoundBoardMaker/discussions): ask a question, share feedback or suggest an idea.
+
+Never publish private audio, logs containing personal data or a GitHub token.
 
 ---
-[Installation](https://github.com/Fablitox/SoundBoardMaker/wiki/Installation-EN) · [Wave Link](https://github.com/Fablitox/SoundBoardMaker/wiki/Wave-Link-EN) · [FAQ](https://github.com/Fablitox/SoundBoardMaker/wiki/FAQ-EN) · [Support](https://github.com/Fablitox/SoundBoardMaker/wiki/Support-EN)
+[Welcome](https://github.com/Fablitox/SoundBoardMaker/wiki/Welcome-EN) · [Wave Link](https://github.com/Fablitox/SoundBoardMaker/wiki/Wave-Link-EN) · [FAQ](https://github.com/Fablitox/SoundBoardMaker/wiki/FAQ-EN) · [Support](https://github.com/Fablitox/SoundBoardMaker/wiki/Support-EN)

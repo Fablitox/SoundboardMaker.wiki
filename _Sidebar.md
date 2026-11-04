@@ -20,4 +20,6 @@
 
 ---
 
-[Site / Website](https://soundboardmaker.com/) · [Releases](https://github.com/Fablitox/SoundBoardMaker/releases) · [Discussions](https://github.com/Fablitox/SoundBoardMaker/discussions)
+[Télécharger — FR](https://soundboardmaker.com/#download) · [Download — EN](https://soundboardmaker.com/en/#download)
+
+[Dernière release / Latest release](https://github.com/Fablitox/SoundBoardMaker/releases/latest) · [Toutes les releases / All releases](https://github.com/Fablitox/SoundBoardMaker/releases) · [Discussions](https://github.com/Fablitox/SoundBoardMaker/discussions)
